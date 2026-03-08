@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>محمد الفقيه | هندسة إنشائية وبرمجة بايثون</title>
+  <meta name="description" content="المهندس محمد الفقيه — مهندس إنشائي ومبرمج بايثون. خبرة في التقييم الزلزالي، التدعيم، الإشراف الموقعي، وأتمتة التحليل الهندسي.">
+  <meta name="keywords" content="هندسة إنشائية, بايثون, ETABS, تقييم زلزالي, تدعيم, OpenSees, Revit, أتمتة">
+  <!-- Tailwind CSS via CDN + basic layer -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome for icons (v6 free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* تحسينات صغيرة للخطوط والظل */
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap');
+    body { font-family: 'Cairo', sans-serif; }
+    .card-hover { transition: transform 0.2s, box-shadow 0.2s; }
+    .card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.04); }
+    .hero-gradient { background: linear-gradient(145deg, #0f2b3d 0%, #1c4a6e 100%); }
+    .section-icon { color: #1e4a6d; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- شريط التنقل -->
+  <nav class="bg-white shadow-md sticky top-0 z-10">
+    <div class="container mx-auto px-6 py-3 flex flex-wrap items-center justify-between">
+      <div class="text-2xl font-bold text-blue-900"><span class="border-b-4 border-blue-600">محمد الفقيه</span> <span class="text-sm font-light text-gray-600 mr-2">P.E., Python Dev.</span></div>
+      <div class="hidden md:flex space-x-8 space-x-reverse font-medium">
+        <a href="#home" class="hover:text-blue-700">الرئيسية</a>
+        <a href="#about" class="hover:text-blue-700">حول</a>
+        <a href="#projects" class="hover:text-blue-700">مشاريع</a>
+        <a href="#services" class="hover:text-blue-700">خدمات</a>
+        <a href="#coding" class="hover:text-blue-700">أعمال برمجية</a>
+        <a href="#education" class="hover:text-blue-700">التعليم</a>
+        <a href="#testimonials" class="hover:text-blue-700">توصيات</a>
+        <a href="#blog" class="hover:text-blue-700">مدونة</a>
+        <a href="#contact" class="hover:text-blue-700">تواصل</a>
+      </div>
+      <button class="md:hidden text-2xl"><i class="fas fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- الصفحة الرئيسية (hero) -->
+  <section id="home" class="hero-gradient text-white py-16">
+    <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+      <div class="md:w-1/3 mb-8 md:mb-0 flex justify-center">
+        <!-- صورة احترافية (placehold) تمثل مهندس في موقع عمل -->
+        <div class="w-64 h-64 rounded-full border-4 border-white shadow-xl overflow-hidden bg-gray-300 flex items-center justify-center">
+          <img src="صورة شخصيه .jpg" alt="المهندس محمد الفقيه في موقع هندسي" class="object-cover w-full h-full">
+        </div>
+      </div>
+      <div class="md:w-2/3 md:pr-12 text-center md:text-right">
+        <h1 class="text-4xl md:text-5xl font-bold leading-tight">مهندس إنشائي  <span class="text-yellow-300">&</span>  مبرمج بايثون</h1>
+        <p class="text-xl mt-4 text-gray-100">محمد الفقيه — دمج الهندسة بالبرمجة لتصميم أذكى وتقييم زلزالي دقيق.</p>
+        <p class="mt-2 text-blue-100">خبرة في التصميم الإنشائي، التدعيم، الإشراف الموقعي، وأتمتة التحليل باستخدام Python.</p>
+        <div class="mt-8 flex flex-wrap justify-center md:justify-start gap-4">
+          <a href="#projects" class="bg-yellow-400 text-gray-900 px-6 py-3 rounded-lg font-bold shadow hover:bg-yellow-300 transition">استعرض المشاريع</a>
+          <a href="#contact" class="border-2 border-white px-6 py-3 rounded-lg font-bold hover:bg-white hover:text-blue-900 transition">تواصل معي</a>
+        </div>
+        <!-- شعار جذاب -->
+        <div class="mt-8 text-2xl italic text-yellow-200">"الجودة والابتكار في كل هيكل وسطر برمجي"</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- حول المهندس + المهارات -->
+  <section id="about" class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-3 text-blue-900">عن المهندس محمد الفقيه</h2>
+      <div class="w-24 h-1 bg-blue-600 mx-auto mb-10"></div>
+      <div class="flex flex-col md:flex-row gap-10">
+        <div class="md:w-1/2 bg-gray-50 p-6 rounded-2xl shadow-md">
+          <p class="text-lg mb-4">مهندس إنشائي ومبرمج بايثون يجمع بين الخبرة المكتبية والميدانية. حاصل على بكالوريوس الهندسة المدنية من جامعة إب، ويتمتع بخبرة تزيد عن 8 سنوات في التقييم الزلزالي، تدعيم المنشآت، والإشراف الموقعي باستخدام أحدث التقنيات.</p>
+          <p class="text-lg mb-4">يطور أدوات برمجية بأتمتة التحليل الهندسي (ETABS, OpenSees) لتسريع استخراج النتائج ورفع كفاءة التصاميم. مؤمن بأن مستقبل الهندسة يكمن في التكامل مع البرمجة.</p>
+          <div class="flex gap-4 mt-6 text-2xl text-blue-700">
+            <span class="bg-blue-100 p-3 rounded-full"><i class="fab fa-python"></i></span>
+            <span class="bg-blue-100 p-3 rounded-full"><i class="fas fa-drafting-compass"></i></span>
+            <span class="bg-blue-100 p-3 rounded-full"><i class="fas fa-hard-hat"></i></span>
+          </div>
+        </div>
+        <div class="md:w-1/2">
+          <h3 class="text-xl font-semibold mb-4 flex items-center"><i class="fas fa-cogs ml-2 text-blue-600"></i>المهارات الأساسية</h3>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="bg-gray-100 p-3 rounded-lg">🔹 التصميم الإنشائي (ETABS, SAFE, Robot)</div>
+            <div class="bg-gray-100 p-3 rounded-lg">🔹 التقييم الزلزالي والتدعيم</div>
+            <div class="bg-gray-100 p-3 rounded-lg">🔹 الإشراف الموقعي وإدارة المشاريع</div>
+            <div class="bg-gray-100 p-3 rounded-lg">🔹 أتمتة التحليل ببايثون (OpenSees, pandas)</div>
+            <div class="bg-gray-100 p-3 rounded-lg">🔹 نمذجة معلومات البناء (Revit, Civil 3D)</div>
+            <div class="bg-gray-100 p-3 rounded-lg">🔹 استخراج البيانات وتقارير ETABS</div>
+          </div>
+          <h3 class="text-xl font-semibold mt-6 mb-2">اللغات</h3>
+          <div class="flex gap-6">
+            <span class="bg-green-100 text-green-800 px-4 py-2 rounded-full">العربية (اللغة الأم)</span>
+            <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full">الإنجليزية (متوسط / تقني)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- المشاريع والإبداعات (عرض مع صور رمزية) -->
+  <section id="projects" class="py-16 bg-gray-100">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center text-blue-900">المشاريع والإبداعات</h2>
+      <div class="w-24 h-1 bg-blue-600 mx-auto my-4"></div>
+      <p class="text-center text-gray-600 mb-10">مجموعة من المشاريع المتميزة في الهندسة والبرمجة</p>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- مشروع 1 -->
+        <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover">
+          <img src="https://placehold.co/600x400/3b82f6/white?text=ETABS+SAFE" class="w-full h-48 object-cover" alt="مشروع تقييم زلزالي">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">تقييم زلزالي لمبنى سكني</h3>
+            <p class="text-gray-600 mb-3">تحليل وتدعيم باستخدام ETABS و SAFE، مع تصميم تدعيمات بالحديد المقوى.</p>
+            <span class="text-sm bg-blue-100 text-blue-800 px-3 py-1 rounded-full">ETABS · SAFE</span>
+          </div>
+        </div>
+        <!-- مشروع 2 -->
+        <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover">
+          <img src="https://placehold.co/600x400/1e4a6d/white?text=Revit+Robot" class="w-full h-48 object-cover" alt="مخططات Revit">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">مخططات منشآت تجارية</h3>
+            <p class="text-gray-600 mb-3">تصميم متكامل باستخدام Revit Structure و Robot Structural Analysis لمشروع فندق.</p>
+            <span class="text-sm bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Revit · Robot · Civil 3D</span>
+          </div>
+        </div>
+        <!-- مشروع 3 بايثون -->
+        <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover">
+          <img src="https://placehold.co/600x400/2ecc71/white?text=Python+ETABS" class="w-full h-48 object-cover" alt="كود بايثون">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">استخراج جداول ETABS ببايثون</h3>
+            <p class="text-gray-600 mb-3">أداة مفتوحة تستخرج قوى القص والعزوم من ETABS API وتحولها إلى Excel بتقرير آلي.</p>
+            <span class="text-sm bg-green-100 text-green-800 px-3 py-1 rounded-full">Python · ETABS API</span>
+          </div>
+        </div>
+        <!-- مشروع 4 بايثون + OpenSees -->
+        <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover">
+          <img src="https://placehold.co/600x400/f39c12/white?text=OpenSees" class="w-full h-48 object-cover" alt="OpenSees">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">تحليل لبنية باستخدام OpenSees</h3>
+            <p class="text-gray-600 mb-3">نموذج لعنصر خرساني مسلح تحت الأحمال الزلزالية، مع معالجة النتائج عبر Python.</p>
+            <span class="text-sm bg-green-100 text-green-800 px-3 py-1 rounded-full">OpenSees · Python</span>
+          </div>
+        </div>
+        <!-- مشروع 5 تدعيم -->
+        <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover">
+          <img src="https://placehold.co/600x400/9b59b6/white?text=تدعيم" class="w-full h-48 object-cover" alt="مشروع تدعيم">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">تدعيم جسور خرسانية</h3>
+            <p class="text-gray-600 mb-3">مشروع تدعيم جسور باستخدام الكربون Fiber والحديد، مع إشراف ميداني كامل.</p>
+            <span class="text-sm bg-blue-100 text-blue-800 px-3 py-1 rounded-full">تدعيم · إشراف</span>
+          </div>
+        </div>
+        <!-- مشروع 6 مكتبة مشاريع (اختياري) -->
+        <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover">
+          <img src="https://placehold.co/600x400/34495e/white?text=مكتبة+المشاريع" class="w-full h-48 object-cover" alt="مكتبة المشاريع">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">مكتبة المشاريع التفاعلية</h3>
+            <p class="text-gray-600 mb-3">معرض صور تفاعلي لمشاريع Revit و ETABS مع إمكانية التحميل (نماذج محدودة).</p>
+            <span class="text-sm bg-purple-100 text-purple-800 px-3 py-1 rounded-full">BIM · عرض</span>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-10">
+        <a href="#" class="inline-block border border-blue-700 text-blue-700 px-8 py-3 rounded-lg hover:bg-blue-700 hover:text-white transition">مشاهدة جميع المشاريع</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- الخدمات المقدمة -->
+  <section id="services" class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center text-blue-900">خدمات استشارية وهندسية</h2>
+      <div class="w-24 h-1 bg-blue-600 mx-auto my-4"></div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
+        <div class="p-6 border-2 border-gray-200 rounded-2xl text-center hover:border-blue-400 transition">
+          <i class="fas fa-draw-polygon text-4xl text-blue-700 mb-4"></i>
+          <h3 class="text-xl font-bold mb-2">تصميم إنشائي</h3>
+          <p class="text-gray-600">تصاميم خرسانية وفولاذية باستخدام ETABS و SAFE و Robot.</p>
+        </div>
+        <div class="p-6 border-2 border-gray-200 rounded-2xl text-center hover:border-blue-400 transition">
+          <i class="fas fa-chart-line text-4xl text-blue-700 mb-4"></i>
+          <h3 class="text-xl font-bold mb-2">تقييم زلزالي وتدعيم</h3>
+          <p class="text-gray-600">تقييم المنشآت القائمة واقتراح حلول التدعيم وفق الكود.</p>
+        </div>
+        <div class="p-6 border-2 border-gray-200 rounded-2xl text-center hover:border-blue-400 transition">
+          <i class="fas fa-hard-hat text-4xl text-blue-700 mb-4"></i>
+          <h3 class="text-xl font-bold mb-2">إشراف موقعي</h3>
+          <p class="text-gray-600">إشراف كامل على التنفيذ باستخدام تقنيات المسح الرقمي.</p>
+        </div>
+        <div class="p-6 border-2 border-gray-200 rounded-2xl text-center hover:border-blue-400 transition">
+          <i class="fas fa-robot text-4xl text-blue-700 mb-4"></i>
+          <h3 class="text-xl font-bold mb-2">أتمتة بايثون</h3>
+          <p class="text-gray-600">تطوير سكريبتات لأتمتة البرامج الهندسية وتحليل البيانات.</p>
+        </div>
+      </div>
+      <div class="mt-12 text-center bg-blue-50 p-8 rounded-3xl">
+        <h3 class="text-2xl font-bold text-blue-800 mb-4">استشارة عبر الإنترنت</h3>
+        <p class="mb-6">يمكنك حجز استشارة مباشرة عبر ملء النموذج في قسم التواصل، وسأجيب في أقرب وقت.</p>
+        <a href="#contact" class="bg-blue-700 text-white px-8 py-3 rounded-full font-bold hover:bg-blue-800">طلب استشارة</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- الأعمال البرمجية (قسم خاص) -->
+  <section id="coding" class="py-16 bg-gray-900 text-white">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center text-yellow-300">أعمال برمجية بايثون</h2>
+      <div class="w-24 h-1 bg-yellow-400 mx-auto my-4"></div>
+      <p class="text-center text-gray-300 mb-10">أدوات ومكتبات طورتها لأتمتة المهام الهندسية</p>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
+          <i class="fab fa-python text-3xl text-yellow-300 mb-3"></i>
+          <h3 class="text-xl font-semibold mb-2">etabs2excel</h3>
+          <p class="text-gray-400 mb-3">مكتبة بايثون تستخرج جداول المقاطع والقوى من ETABS وتنشئ تقريراً منسقاً.</p>
+          <code class="text-sm bg-gray-700 p-1 rounded">pip install etabs2excel</code>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
+          <i class="fas fa-code-branch text-3xl text-yellow-300 mb-3"></i>
+          <h3 class="text-xl font-semibold mb-2">OpenSeesPy-tools</h3>
+          <p class="text-gray-400 mb-3">وحدات لإنشاء نماذج عناصر محدودة وتحليل زلزالي باستخدام OpenSees.</p>
+          <span class="text-xs bg-yellow-600 px-2 py-1 rounded">GitHub</span>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
+          <i class="fas fa-table text-3xl text-yellow-300 mb-3"></i>
+          <h3 class="text-xl font-semibold mb-2">AutoReports</h3>
+          <p class="text-gray-400 mb-3">أتمتة إنشاء تقارير التصميم من بيانات ETABS و Excel باستخدام pandas.</p>
+          <span class="text-sm text-gray-400">private tool</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- التعليم والشهادات -->
+  <section id="education" class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center text-blue-900">التعليم والشهادات</h2>
+      <div class="w-24 h-1 bg-blue-600 mx-auto my-4"></div>
+      <div class="flex flex-col md:flex-row gap-10 mt-6">
+        <div class="md:w-1/2 bg-gray-50 p-6 rounded-2xl">
+          <div class="flex items-center gap-4 mb-4">
+            <i class="fas fa-graduation-cap text-4xl text-blue-600"></i>
+            <div>
+              <h3 class="text-2xl font-bold">بكالوريوس الهندسة المدنية</h3>
+              <p class="text-gray-600">جامعة إب - اليمن | ٢٠١٤</p>
+            </div>
+          </div>
+          <p class="text-gray-700 mr-12">مشروع تخرج في تحليل المنشآت الخرسانية باستخدام الكمبيوتر، بتقدير امتياز.</p>
+        </div>
+        <div class="md:w-1/2 bg-gray-50 p-6 rounded-2xl">
+          <h3 class="text-2xl font-bold mb-4 flex items-center gap-2"><i class="fas fa-certificate text-blue-600"></i> دورات وشهادات</h3>
+          <ul class="list-disc list-inside space-y-2 text-gray-700">
+            <li>دورة متقدمة في التصميم الزلزالي (ASCE 7) - المعهد السعودي</li>
+            <li>احتراف بايثون لتحليل البيانات (Pandas, NumPy) - منصة Coursera</li>
+            <li>ETABS Professional – شركة CSI (شهادة معتمدة)</li>
+            <li>Revit Structure Essential – Autodesk</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- شهادات العملاء / التوصيات -->
+  <section id="testimonials" class="py-16 bg-gray-100">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center text-blue-900">توصيات العملاء</h2>
+      <div class="w-24 h-1 bg-blue-600 mx-auto my-4"></div>
+      <div class="grid md:grid-cols-2 gap-6 mt-10">
+        <div class="bg-white p-6 rounded-2xl shadow-md relative">
+          <i class="fas fa-quote-right absolute top-4 left-4 text-4xl text-gray-300"></i>
+          <p class="text-gray-700 mb-4">"المهندس محمد قام بتقييم زلزالي دقيق لمبنانا واقترح تدعيمات عملية بتكلفة معقولة. احترافي جداً وأخلاق عالية."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 bg-blue-200 rounded-full flex items-center justify-center font-bold text-xl">أ.خ</div>
+            <div><span class="font-bold">أحمد خالد</span> <span class="text-gray-500">- مالك مشروع تجاري</span></div>
+          </div>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-md relative">
+          <i class="fas fa-quote-right absolute top-4 left-4 text-4xl text-gray-300"></i>
+          <p class="text-gray-700 mb-4">"أتمتة استخراج الجداول من ETABS باستخدام كود محمد وفرت علينا أياماً من العمل اليدوي. كود نظيف وسهل التعديل."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 bg-green-200 rounded-full flex items-center justify-center font-bold text-xl">س.م</div>
+            <div><span class="font-bold">سامي محمد</span> <span class="text-gray-500">- مهندس تصميم</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- المدونة (اختياري) - قسم سريع -->
+  <section id="blog" class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center text-blue-900">مدونة المهندس</h2>
+      <div class="w-24 h-1 bg-blue-600 mx-auto my-4"></div>
+      <p class="text-center text-gray-600 mb-8">أحدث المقالات في الهندسة والبرمجة</p>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="border rounded-lg p-5">
+          <h3 class="font-bold text-xl mb-2">التقييم الزلزالي باستخدامETABS</h3>
+          <p class="text-gray-600 text-sm mb-3">نصائح عملية حول نمذجة الأحمال الزلزالية وتفسير النتائج...</p>
+          <a href="#" class="text-blue-600">قراءة المزيد</a>
+        </div>
+        <div class="border rounded-lg p-5">
+          <h3 class="font-bold text-xl mb-2">أتمتة مهام المهندس ببايثون</h3>
+          <p class="text-gray-600 text-sm mb-3">كيف تبني سكريبت بسيط لاستخراج البيانات من برامج الهندسة...</p>
+          <a href="#" class="text-blue-600">قراءة المزيد</a>
+        </div>
+        <div class="border rounded-lg p-5">
+          <h3 class="font-bold text-xl mb-2">دمج OpenSees مع بايثون</h3>
+          <p class="text-gray-600 text-sm mb-3">مقدمة لتحليل العناصر المحدودة باستخدام OpenSeesPy مع أمثلة...</p>
+          <a href="#" class="text-blue-600">قراءة المزيد</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم التواصل المتكامل (مع جميع الروابط والنموذج الفعال) -->
+  <section id="contact" class="py-16 bg-gray-800 text-white">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center text-yellow-300">تواصل مع المهندس</h2>
+      <div class="w-24 h-1 bg-yellow-400 mx-auto my-4"></div>
+      
+      <div class="flex flex-col md:flex-row gap-10 mt-8">
+        <!-- الجانب الأيمن: معلومات التواصل -->
+        <div class="md:w-1/2 space-y-4">
+          
+          <!-- وسائل التواصل الاجتماعي -->
+          <h3 class="text-xl font-semibold text-yellow-300 mb-3">وسائل التواصل الاجتماعي</h3>
+          
+          <!-- لينكد إن -->
+          <div class="flex items-center gap-4">
+            <i class="fab fa-linkedin text-2xl w-8 text-yellow-300"></i>
+            <a href="https://www.linkedin.com/in/%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D9%86%D9%87%D9%85%D9%8A-7972b8312" 
+               target="_blank" rel="noopener noreferrer" 
+               class="hover:text-yellow-300 transition break-all">
+              linkedin.com/in/محمد-النهمي
+            </a>
+          </div>
+          
+          <!-- فيسبوك -->
+          <div class="flex items-center gap-4">
+            <i class="fab fa-facebook text-2xl w-8 text-yellow-300"></i>
+            <a href="https://www.facebook.com/share/1CFisvosCu/" 
+               target="_blank" rel="noopener noreferrer" 
+               class="hover:text-yellow-300 transition break-all">
+              facebook.com/mohammed.alnihmi
+            </a>
+          </div>
+          
+          <!-- إنستجرام -->
+          <div class="flex items-center gap-4">
+            <i class="fab fa-instagram text-2xl w-8 text-yellow-300"></i>
+            <a href="https://www.instagram.com/mohammad.alnihmi" 
+               target="_blank" rel="noopener noreferrer" 
+               class="hover:text-yellow-300 transition break-all">
+              instagram.com/mohammad.alnihmi
+            </a>
+          </div>
+          
+          <!-- جيثب -->
+          <div class="flex items-center gap-4">
+            <i class="fab fa-github text-2xl w-8 text-yellow-300"></i>
+            <a href="https://github.com/moh-faqih" 
+               target="_blank" rel="noopener noreferrer" 
+               class="hover:text-yellow-300 transition break-all">
+              github.com/moh-faqih
+            </a>
+          </div>
+          
+          <!-- خط فاصل -->
+          <div class="border-t border-gray-600 my-4"></div>
+          
+          <!-- معلومات الاتصال المباشر -->
+          <h3 class="text-xl font-semibold text-yellow-300 mb-3">معلومات الاتصال المباشر</h3>
+          
+          <!-- الواتساب -->
+          <div class="flex items-center gap-4">
+            <i class="fab fa-whatsapp text-2xl w-8 text-yellow-300"></i>
+            <a href="https://wa.me/967737342611" 
+               target="_blank" rel="noopener noreferrer" 
+               class="hover:text-yellow-300 transition">
+              +967 737 342 611
+            </a>
+            <span class="text-xs bg-green-600 px-2 py-1 rounded-full">واتساب</span>
+          </div>
+          
+          <!-- البريد الإلكتروني -->
+          <div class="flex items-center gap-4">
+            <i class="fas fa-envelope text-2xl w-8 text-yellow-300"></i>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=alnihmi2000@gmail.com" 
+               target="_blank" rel="noopener noreferrer"
+               class="hover:text-yellow-300 transition">
+              alnihmi2000@gmail.com
+            </a>
+          </div>
+          
+          <!-- الموقع على الخريطة -->
+          <div class="flex items-center gap-4">
+            <i class="fas fa-map-marker-alt text-2xl w-8 text-yellow-300"></i>
+            <a href="https://maps.app.goo.gl/UFSGq4YNVvUu5PnVA" 
+               target="_blank" rel="noopener noreferrer" 
+               class="hover:text-yellow-300 transition break-all">
+              الموقع على خرائط Google
+            </a>
+          </div>
+          
+          <!-- الهاتف -->
+          <div class="flex items-center gap-4">
+            <i class="fas fa-phone-alt text-2xl w-8 text-yellow-300"></i>
+            <a href="tel:+967737342611" class="hover:text-yellow-300 transition">
+              +967 737 342 611
+            </a>
+          </div>
+          
+        </div>
+        
+        <!-- الجانب الأيسر: نموذج التواصل الفعال -->
+        <div class="md:w-1/2 bg-gray-700 p-6 rounded-2xl">
+          <h3 class="text-2xl font-bold mb-4">أرسل رسالة مباشرة</h3>
+          <form id="contactForm" method="POST" action="https://formsubmit.co/alnihmi2000@gmail.com">
+            <!-- حقول مخفية لخدمة FormSubmit -->
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_language" value="arabic">
+            <input type="hidden" name="_template" value="box">
+            <!-- مهم: غير هذا الرابط إلى رابط صفحة الشكر بعد رفع الموقع -->
+            <input type="hidden" name="_next" value="https://your-domain.com/thank-you.html">
+            <!-- حماية من البريد العشوائي -->
+            <input type="text" name="_honey" style="display:none">
+            
+            <div class="grid grid-cols-2 gap-4 mb-4">
+              <input type="text" name="name" placeholder="الاسم" required
+                     class="w-full p-3 rounded bg-gray-600 text-white placeholder-gray-300 border border-gray-500 focus:border-yellow-300 focus:outline-none">
+              <input type="email" name="email" placeholder="البريد الإلكتروني" required
+                     class="w-full p-3 rounded bg-gray-600 text-white placeholder-gray-300 border border-gray-500 focus:border-yellow-300 focus:outline-none">
+            </div>
+            
+            <input type="text" name="_subject" placeholder="الموضوع" required
+                   class="w-full p-3 mb-4 rounded bg-gray-600 text-white placeholder-gray-300 border border-gray-500 focus:border-yellow-300 focus:outline-none">
+            
+            <textarea rows="4" name="message" placeholder="الرسالة..." required
+                      class="w-full p-3 mb-4 rounded bg-gray-600 text-white placeholder-gray-300 border border-gray-500 focus:border-yellow-300 focus:outline-none"></textarea>
+            
+            <button type="submit" class="bg-yellow-400 text-gray-900 px-6 py-3 rounded-lg font-bold hover:bg-yellow-300 w-full transition duration-200">
+              إرسال الرسالة
+            </button>
+            
+            <p class="text-xs text-gray-400 mt-3 text-center">
+              <i class="fas fa-lock ml-1"></i> سيتم إرسال رسالتك بشكل آمن إلى بريدي الإلكتروني
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- التذييل المطور (مع أيقونات التواصل) -->
+  <footer class="bg-gray-900 text-gray-400 py-6 text-center border-t border-gray-700">
+    <p>© ٢٠٢٥ المهندس محمد الفقيه - جميع الحقوق محفوظة. تصميم يجمع بين الهندسة والبرمجة.</p>
+    <div class="flex justify-center gap-4 mt-3 text-xl">
+      <a href="https://www.facebook.com/share/1CFisvosCu/" target="_blank" class="hover:text-yellow-300"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/mohammad.alnihmi" target="_blank" class="hover:text-yellow-300"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/in/%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D9%86%D9%87%D9%85%D9%8A-7972b8312" target="_blank" class="hover:text-yellow-300"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/moh-faqih" target="_blank" class="hover:text-yellow-300"><i class="fab fa-github"></i></a>
+      <a href="https://wa.me/967737342611" target="_blank" class="hover:text-yellow-300"><i class="fab fa-whatsapp"></i></a>
+    </div>
+    <p class="mt-2 text-sm">هندسة إنشائية · بايثون · ابتكار</p>
+  </footer>
+
+</body>
+</html>
